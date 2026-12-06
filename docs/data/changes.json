@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "bootstrap": false,
  "changes": [
   {
@@ -361,42 +361,6 @@
    "pdf_url": "",
    "advertisement_title": "Apply Now",
    "special_drive": "OBC, SC/ST, EWS, PwD, Special Drive"
-  },
-  {
-   "new": true,
-   "type": "new",
-   "institution": "IIT Bhubaneswar",
-   "position": "",
-   "advertisement_number": "",
-   "application_deadline": "",
-   "recruitment_url": "https://www.iitbbs.ac.in/faculty-openings.php",
-   "pdf_url": "",
-   "advertisement_title": "Placements",
-   "special_drive": ""
-  },
-  {
-   "new": true,
-   "type": "new",
-   "institution": "IIT Bhubaneswar",
-   "position": "",
-   "advertisement_number": "",
-   "application_deadline": "",
-   "recruitment_url": "https://www.iitbbs.ac.in/faculty-openings.php",
-   "pdf_url": "",
-   "advertisement_title": "Placements",
-   "special_drive": ""
-  },
-  {
-   "new": true,
-   "type": "new",
-   "institution": "IIT Bhubaneswar",
-   "position": "",
-   "advertisement_number": "",
-   "application_deadline": "",
-   "recruitment_url": "https://www.iitbbs.ac.in/faculty-openings.php",
-   "pdf_url": "",
-   "advertisement_title": "Placements",
-   "special_drive": ""
   },
   {
    "new": true,
