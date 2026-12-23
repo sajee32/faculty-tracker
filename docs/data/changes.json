@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "bootstrap": false,
  "changes": [
   {
@@ -401,6 +401,30 @@
   {
    "new": true,
    "type": "new",
+   "institution": "IIT Jodhpur",
+   "position": "",
+   "advertisement_number": "",
+   "application_deadline": "",
+   "recruitment_url": "https://erponline.iitj.ac.in/Jobs/auth/facapps.htm",
+   "pdf_url": "",
+   "advertisement_title": "Apply for Faculty Positions",
+   "special_drive": ""
+  },
+  {
+   "new": true,
+   "type": "new",
+   "institution": "IIT Jodhpur",
+   "position": "",
+   "advertisement_number": "",
+   "application_deadline": "",
+   "recruitment_url": "https://iitj.ac.in/faculty-positions/en/faculty-positions",
+   "pdf_url": "",
+   "advertisement_title": "Faculty Positions",
+   "special_drive": ""
+  },
+  {
+   "new": true,
+   "type": "new",
    "institution": "IIT Indore",
    "position": "",
    "advertisement_number": "",
@@ -426,13 +450,13 @@
    "new": true,
    "type": "new",
    "institution": "IIT BHU",
-   "position": "Assistant Professor, Associate Professor, Professor",
+   "position": "Assistant Professor, Professor",
    "advertisement_number": "",
    "application_deadline": "",
    "recruitment_url": "https://facultyrecruitment.iitbhu.ac.in/faculty/change_password/",
    "pdf_url": "",
    "advertisement_title": "Forgot Password?",
-   "special_drive": "Special Drive"
+   "special_drive": ""
   },
   {
    "new": true,

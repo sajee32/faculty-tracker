@@ -1,10 +1,9 @@
 {
- "updated": "2026-12-22T14:56:05.378602+00:00",
+ "updated": "2026-12-23T14:47:32.151371+00:00",
  "institutes": 23,
  "errors": {
-  "IIT Patna": "HTTPSConnectionPool(host='recruitment.iitp.ac.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruitment.iitp.ac.in', port=443) at 0x7ff4615a59d0>, 'Connection to recruitment.iitp.ac.in timed out. (connect timeout=30)'))",
-  "IIT Jodhpur": "HTTPSConnectionPool(host='iitj.ac.in', port=443): Max retries exceeded with url: /faculty-positions/en/faculty-positions (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-  "IIT Tirupati": "HTTPSConnectionPool(host='iittp.ac.in', port=443): Max retries exceeded with url: /recruitment (Caused by ConnectTimeoutError(<HTTPSConnection(host='iittp.ac.in', port=443) at 0x7ff460b281a0>, 'Connection to iittp.ac.in timed out. (connect timeout=30)'))",
+  "IIT Patna": "HTTPSConnectionPool(host='recruitment.iitp.ac.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruitment.iitp.ac.in', port=443) at 0x7f42465a62d0>, 'Connection to recruitment.iitp.ac.in timed out. (connect timeout=30)'))",
+  "IIT Tirupati": "HTTPSConnectionPool(host='iittp.ac.in', port=443): Max retries exceeded with url: /recruitment (Caused by ConnectTimeoutError(<HTTPSConnection(host='iittp.ac.in', port=443) at 0x7f4245bf6870>, 'Connection to iittp.ac.in timed out. (connect timeout=30)'))",
   "IIT Bhilai": "HTTPSConnectionPool(host='iitbhilai.ac.in', port=443): Max retries exceeded with url: /index.php?pid=rec_faculty (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
   "IIT Dharwad": "HTTPSConnectionPool(host='www.portal.iitdh.ac.in', port=443): Max retries exceeded with url: /faculty-recruitment (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.portal.iitdh.ac.in'. (_ssl.c:1011)\")))"
  }
