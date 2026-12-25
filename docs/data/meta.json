@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-24T14:49:18.834292+00:00",
+ "updated": "2026-12-25T14:40:30.727109+00:00",
  "institutes": 23,
  "errors": {
-  "IIT Patna": "HTTPSConnectionPool(host='recruitment.iitp.ac.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruitment.iitp.ac.in', port=443) at 0x7fa4ab012720>, 'Connection to recruitment.iitp.ac.in timed out. (connect timeout=30)'))",
-  "IIT Tirupati": "HTTPSConnectionPool(host='iittp.ac.in', port=443): Max retries exceeded with url: /recruitment (Caused by ConnectTimeoutError(<HTTPSConnection(host='iittp.ac.in', port=443) at 0x7fa4aa3ae600>, 'Connection to iittp.ac.in timed out. (connect timeout=30)'))",
+  "IIT Patna": "HTTPSConnectionPool(host='recruitment.iitp.ac.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='recruitment.iitp.ac.in', port=443) at 0x7f49c3cc3da0>, 'Connection to recruitment.iitp.ac.in timed out. (connect timeout=30)'))",
   "IIT Bhilai": "HTTPSConnectionPool(host='iitbhilai.ac.in', port=443): Max retries exceeded with url: /index.php?pid=rec_faculty (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
   "IIT Dharwad": "HTTPSConnectionPool(host='www.portal.iitdh.ac.in', port=443): Max retries exceeded with url: /faculty-recruitment (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.portal.iitdh.ac.in'. (_ssl.c:1011)\")))"
  }
