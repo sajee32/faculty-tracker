@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "bootstrap": false,
  "changes": [
   {
@@ -408,18 +408,6 @@
    "recruitment_url": "https://www.iiti.ac.in/careers/teaching_positions",
    "pdf_url": "",
    "advertisement_title": "View All",
-   "special_drive": ""
-  },
-  {
-   "new": true,
-   "type": "new",
-   "institution": "IIT Mandi",
-   "position": "",
-   "advertisement_number": "",
-   "application_deadline": "",
-   "recruitment_url": "javascript:void(0)",
-   "pdf_url": "",
-   "advertisement_title": "Faculty",
    "special_drive": ""
   },
   {
