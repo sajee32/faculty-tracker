@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "bootstrap": false,
  "changes": [
   {
@@ -420,18 +420,6 @@
    "recruitment_url": "javascript:void(0)",
    "pdf_url": "",
    "advertisement_title": "Faculty",
-   "special_drive": ""
-  },
-  {
-   "new": true,
-   "type": "new",
-   "institution": "IIT BHU",
-   "position": "Assistant Professor, Professor",
-   "advertisement_number": "",
-   "application_deadline": "",
-   "recruitment_url": "https://facultyrecruitment.iitbhu.ac.in/faculty/change_password/",
-   "pdf_url": "",
-   "advertisement_title": "Forgot Password?",
    "special_drive": ""
   },
   {
