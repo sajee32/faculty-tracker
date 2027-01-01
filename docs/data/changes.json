@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "bootstrap": false,
  "changes": [
   {
@@ -120,6 +120,18 @@
    "recruitment_url": "https://home.iitd.ac.in/jobs-iitd/index.php",
    "pdf_url": "https://home.iitd.ac.in/jobs-iitd/uploads/MAIN SRD ADVERTISEMENT_01.01.2027.pdf",
    "advertisement_title": "Advertisement",
+   "special_drive": "Special Drive"
+  },
+  {
+   "new": true,
+   "type": "new",
+   "institution": "IIT Delhi",
+   "position": "Assistant Professor",
+   "advertisement_number": "IITD/EST-1/01/2027",
+   "application_deadline": "2027-04-30",
+   "recruitment_url": "https://ecampus.iitd.ac.in/IITDFR-0/login",
+   "pdf_url": "",
+   "advertisement_title": "Apply Now",
    "special_drive": "Special Drive"
   },
   {
@@ -432,6 +444,18 @@
    "recruitment_url": "javascript:void(0)",
    "pdf_url": "",
    "advertisement_title": "Faculty",
+   "special_drive": ""
+  },
+  {
+   "new": true,
+   "type": "new",
+   "institution": "IIT BHU",
+   "position": "",
+   "advertisement_number": "",
+   "application_deadline": "",
+   "recruitment_url": "https://facultyrecruitment.iitbhu.ac.in/faculty/change_password/",
+   "pdf_url": "",
+   "advertisement_title": "Forgot Password?",
    "special_drive": ""
   },
   {
